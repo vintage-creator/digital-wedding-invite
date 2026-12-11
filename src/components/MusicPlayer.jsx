@@ -12,7 +12,7 @@ export default function MusicPlayer({ isPlaying, setIsPlaying }) {
   const audioRef = useRef(null);
   const volumeRef = useRef(DEFAULT_VOLUME); // always-current volume for async callbacks
 
-  const musicUrl = '/assets/the-vow-ruthanne-acoustic-or-instrumental.mp3';
+  const musicUrl = '/assets/how-long-will-i-love-you.mp3';
 
   // Keep volumeRef in sync so event handlers always read the latest value
   useEffect(() => {
@@ -108,8 +108,8 @@ export default function MusicPlayer({ isPlaying, setIsPlaying }) {
           onClick={togglePlay}
           className={`music-icon-button ${isPlaying ? 'music-icon-button-playing' : ''}`}
           title={audioUnavailable
-            ? "Add 'The Vow' by RuthAnne audio file to enable music"
-            : isPlaying ? 'Pause The Vow by RuthAnne' : "Play 'The Vow' by RuthAnne"}
+            ? 'Wedding music audio file unavailable'
+            : isPlaying ? "Pause 'How Long Will I Love You'" : "Play 'How Long Will I Love You'"}
           aria-label={audioUnavailable ? 'Music file unavailable' : isPlaying ? 'Pause music' : 'Play music'}
           aria-pressed={isPlaying}
           disabled={audioUnavailable}

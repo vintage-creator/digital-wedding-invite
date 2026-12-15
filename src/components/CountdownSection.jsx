@@ -4,9 +4,9 @@ import { Clock, Calendar } from 'lucide-react';
 export default function CountdownSection() {
   const [activeTab, setActiveTab] = useState('traditional'); // 'traditional' | 'white'
 
-  // Target dates: Dec 17, 2026 for Traditional, Dec 19, 2026 for White Wedding
-  const traditionalDate = new Date('2026-12-17T10:00:00+01:00').getTime();
-  const whiteDate = new Date('2026-12-19T11:00:00+01:00').getTime();
+  // Target dates: Dec 17, 2026 2:00 PM WAT for Traditional, Dec 19, 2026 2:00 PM WAT for White Wedding
+  const traditionalDate = new Date('2026-12-17T14:00:00+01:00').getTime();
+  const whiteDate = new Date('2026-12-19T14:00:00+01:00').getTime();
 
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 

@@ -9,7 +9,7 @@ export default function EventsSection() {
       id: 'traditional',
       type: 'Traditional Marriage',
       date: 'Thursday, 17th December 2026',
-      time: '10:00 AM WAT',
+      time: '2:00 PM WAT',
       venue: 'The Nest Gardens Guzape',
       address: 'Plot 1042, Guzape District, Abuja, Nigeria',
       attire: 'Ivory · Sage Green · Champagne Gold',
@@ -17,14 +17,14 @@ export default function EventsSection() {
       mapUrl: 'https://maps.google.com/?q=The+Nest+Gardens+Guzape+Abuja',
       calendarTitle: 'Deborah & Tom — Traditional Wedding',
       calendarDescription: 'Traditional Marriage Ceremony for Deborah & Tom.',
-      calendarStart: '20261217T100000',
-      calendarEnd: '20261217T160000'
+      calendarStart: '20261217T140000',
+      calendarEnd: '20261217T200000'
     },
     {
       id: 'church',
       type: 'Holy Matrimony (Church Ceremony)',
       date: 'Saturday, 19th December 2026',
-      time: '11:00 AM WAT',
+      time: '2:00 PM WAT',
       venue: 'Christ Embassy Abuja Zonal Church, Loveworld Auditorium',
       address: '1 Loveworld St, Jabi, Abuja 900108, Federal Capital Territory, Nigeria',
       attire: 'Blush Pink · Burgundy · Nude & Gold Accent',
@@ -32,14 +32,14 @@ export default function EventsSection() {
       mapUrl: 'https://maps.google.com/?q=Christ+Embassy+Abuja+Zonal+Church+Loveworld+Auditorium+1+Loveworld+St+Jabi+Abuja',
       calendarTitle: 'Deborah & Tom — Holy Matrimony Ceremony',
       calendarDescription: 'Holy Matrimony Ceremony for Deborah & Tom at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.',
-      calendarStart: '20261219T110000',
-      calendarEnd: '20261219T130000'
+      calendarStart: '20261219T140000',
+      calendarEnd: '20261219T160000'
     },
     {
       id: 'reception',
       type: 'White Wedding Reception',
       date: 'Saturday, 19th December 2026',
-      time: '1:30 PM WAT',
+      time: '4:30 PM WAT',
       venue: 'Bolton White Event Centre',
       address: '31 Kigoma Street, Wuse Zone 7, Abuja, Nigeria',
       attire: 'Formal / Black Tie Optional (Olive & Nude accents)',
@@ -47,8 +47,8 @@ export default function EventsSection() {
       mapUrl: 'https://maps.google.com/?q=31+Kigoma+Street+Wuse+Zone+7+Abuja+Bolton+White+Event+Centre',
       calendarTitle: 'Deborah & Tom — Wedding Reception (Abuja)',
       calendarDescription: 'White Wedding Reception for Deborah & Tom at Bolton White Event Centre, Wuse Zone 7, Abuja.',
-      calendarStart: '20261219T133000',
-      calendarEnd: '20261219T190000'
+      calendarStart: '20261219T163000',
+      calendarEnd: '20261219T220000'
     }
   ];
 

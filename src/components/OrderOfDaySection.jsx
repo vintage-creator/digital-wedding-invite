@@ -5,19 +5,19 @@ export default function OrderOfDaySection() {
   const [activeTab, setActiveTab] = useState('traditional');
 
   const traditionalSchedule = [
-    { time: '10:00 AM', title: 'Guest Arrival & Welcome', desc: 'Arrival of guests at The Nest Gardens Guzape, welcomed with traditional music.' },
-    { time: '11:00 AM', title: 'Bride & Groom Entrance', desc: 'Grand entry of the families and couple in rich traditional regal attire.' },
-    { time: '12:30 PM', title: 'Dowry & Marriage Rites', desc: 'Traditional blessing, exchange of gifts, and cultural marriage rites.' },
-    { time: '02:00 PM', title: 'Buffet Feast & Refreshments', desc: 'Sumptuous local delicacies, fine wines, and cultural dance performances.' },
-    { time: '04:00 PM', title: 'Photo Sessions & Toast', desc: 'Family photographs, cutting of traditional cake, and open floor dancing.' }
+    { time: '02:00 PM', title: 'Guest Arrival & Welcome', desc: 'Arrival of guests at The Nest Gardens Guzape, welcomed with traditional music.' },
+    { time: '03:00 PM', title: 'Bride & Groom Entrance', desc: 'Grand entry of the families and couple in rich traditional regal attire.' },
+    { time: '04:00 PM', title: 'Dowry & Marriage Rites', desc: 'Traditional blessing, exchange of gifts, and cultural marriage rites.' },
+    { time: '05:30 PM', title: 'Buffet Feast & Refreshments', desc: 'Sumptuous local delicacies, fine wines, and cultural dance performances.' },
+    { time: '07:00 PM', title: 'Photo Sessions & Toast', desc: 'Family photographs, cutting of traditional cake, and open floor dancing.' }
   ];
 
   const whiteSchedule = [
-    { time: '11:00 AM', title: 'Holy Matrimony Ceremony', desc: 'Exchange of vows and rings at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.' },
-    { time: '12:30 PM', title: 'Cocktail & Mocktail Hour', desc: 'Transition to Bolton White Event Centre for welcome cocktails, canapés, and photo sessions.' },
-    { time: '01:30 PM', title: 'Grand Reception Entry', desc: 'Entrance of bridal party and Deborah & Tom’s first dance at Bolton White Event Centre.' },
-    { time: '03:00 PM', title: 'Gourmet Banquet & Speeches', desc: 'Three-course dinner, family toasts, and cake cutting.' },
-    { time: '05:00 PM', title: 'After-Party & Celebration', desc: 'DJ music, dancing, bouquet toss, and midnight snacks.' }
+    { time: '02:00 PM', title: 'Holy Matrimony Ceremony', desc: 'Exchange of vows and rings at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.' },
+    { time: '03:30 PM', title: 'Cocktail & Mocktail Hour', desc: 'Transition to Bolton White Event Centre for welcome cocktails, canapés, and photo sessions.' },
+    { time: '04:30 PM', title: 'Grand Reception Entry', desc: 'Entrance of bridal party and Deborah & Tom’s first dance at Bolton White Event Centre.' },
+    { time: '06:00 PM', title: 'Gourmet Banquet & Speeches', desc: 'Three-course dinner, family toasts, and cake cutting.' },
+    { time: '08:00 PM', title: 'After-Party & Celebration', desc: 'DJ music, dancing, bouquet toss, and midnight snacks.' }
   ];
 
   const currentSchedule = activeTab === 'traditional' ? traditionalSchedule : whiteSchedule;

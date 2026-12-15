@@ -39,7 +39,7 @@ export default function EventsSection() {
       id: 'reception',
       type: 'White Wedding Reception',
       date: 'Saturday, 19th December 2026',
-      time: '4:30 PM WAT',
+      time: '2:00 PM WAT',
       venue: 'Bolton White Event Centre',
       address: '31 Kigoma Street, Wuse Zone 7, Abuja, Nigeria',
       attire: 'Formal / Black Tie Optional (Olive & Nude accents)',
@@ -47,8 +47,8 @@ export default function EventsSection() {
       mapUrl: 'https://maps.google.com/?q=31+Kigoma+Street+Wuse+Zone+7+Abuja+Bolton+White+Event+Centre',
       calendarTitle: 'Deborah & Tom — Wedding Reception (Abuja)',
       calendarDescription: 'White Wedding Reception for Deborah & Tom at Bolton White Event Centre, Wuse Zone 7, Abuja.',
-      calendarStart: '20261219T163000',
-      calendarEnd: '20261219T220000'
+      calendarStart: '20261219T140000',
+      calendarEnd: '20261219T200000'
     }
   ];
 

@@ -24,7 +24,7 @@ export default function EventsSection() {
       id: 'church',
       type: 'Holy Matrimony (Church Ceremony)',
       date: 'Saturday, 19th December 2026',
-      time: '2:00 PM WAT',
+      time: '10:00 AM WAT',
       venue: 'Christ Embassy Abuja Zonal Church, Loveworld Auditorium',
       address: '1 Loveworld St, Jabi, Abuja 900108, Federal Capital Territory, Nigeria',
       attire: 'Blush Pink · Burgundy · Nude & Gold Accent',
@@ -32,8 +32,8 @@ export default function EventsSection() {
       mapUrl: 'https://maps.google.com/?q=Christ+Embassy+Abuja+Zonal+Church+Loveworld+Auditorium+1+Loveworld+St+Jabi+Abuja',
       calendarTitle: 'Deborah & Tom — Holy Matrimony Ceremony',
       calendarDescription: 'Holy Matrimony Ceremony for Deborah & Tom at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.',
-      calendarStart: '20261219T140000',
-      calendarEnd: '20261219T160000'
+      calendarStart: '20261219T100000',
+      calendarEnd: '20261219T123000'
     },
     {
       id: 'reception',

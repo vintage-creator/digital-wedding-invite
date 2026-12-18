@@ -13,11 +13,11 @@ export default function OrderOfDaySection() {
   ];
 
   const whiteSchedule = [
-    { time: '02:00 PM', title: 'Holy Matrimony Ceremony', desc: 'Exchange of vows and rings at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.' },
+    { time: '10:00 AM', title: 'Holy Matrimony Ceremony', desc: 'Exchange of vows and rings at Christ Embassy Abuja Zonal Church, Loveworld Auditorium, Jabi.' },
+    { time: '01:00 PM', title: 'Cocktail & Mocktail Hour', desc: 'Welcome cocktails, canapés, and photo sessions at Bolton White Event Centre.' },
     { time: '02:00 PM', title: 'Grand Reception Entry', desc: 'Reception doors open at Bolton White Event Centre with bridal party entrance and Deborah & Tom’s first dance.' },
-    { time: '02:30 PM', title: 'Cocktail & Mocktail Hour', desc: 'Welcome cocktails, canapés, and photo sessions at Bolton White Event Centre.' },
-    { time: '04:00 PM', title: 'Gourmet Banquet & Speeches', desc: 'Three-course dinner, family toasts, and cake cutting.' },
-    { time: '06:00 PM', title: 'After-Party & Celebration', desc: 'DJ music, dancing, bouquet toss, and midnight snacks.' }
+    { time: '03:30 PM', title: 'Gourmet Banquet & Speeches', desc: 'Three-course dinner, family toasts, and cake cutting.' },
+    { time: '05:30 PM', title: 'After-Party & Celebration', desc: 'DJ music, dancing, bouquet toss, and midnight snacks.' }
   ];
 
   const currentSchedule = activeTab === 'traditional' ? traditionalSchedule : whiteSchedule;
